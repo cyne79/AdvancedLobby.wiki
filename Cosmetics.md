@@ -19,5 +19,6 @@
 | Sea Lantern Balloon | advancedlobby.cosmetics.balloons.sea_lantern |
 | Bookshelf Balloon | advancedlobby.cosmetics.balloons.bookshelf |
 | Note Block Balloon | advancedlobby.cosmetics.balloons.note_block |
-
+| Grappling Hook Gadget | advancedlobby.cosmetics.gadgets.grappling_hook |
+| Rocket Jump Gadget | advancedlobby.cosmetics.gadgets.rocket_jump |
 
