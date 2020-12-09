@@ -1,5 +1,5 @@
 | Command | Alias | Permission |
-| --- | --- |
+| --- | --- | --- |
 | /advancedlobby | /al | advancedlobby.admin |
 | /build | /edit | advancedlobby.commands.build |
 | /chatclear | /cc | advancedlobby.commands.chatclear[.bypass] |
