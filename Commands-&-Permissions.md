@@ -6,6 +6,6 @@
 | /chatclear | /cc | advancedlobby.commands.chatclear |
 | /fly | | advancedlobby.commands.fly |
 | /gamemode | /gm | advancedlobby.commands.gamemode |
-| /globalmute | /gmute | advancedlobby.commands.globalmute[.bypass] |
+| /globalmute | /gmute | advancedlobby.commands.globalmute |
 | /teleportall | /tpall | advancedlobby.commands.teleportall |
 
